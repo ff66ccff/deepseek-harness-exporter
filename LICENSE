@@ -1,0 +1,41 @@
+MIT Non-Commercial License (MIT-NC)
+
+Custom non-commercial variant of the MIT License.
+This is not the OSI-approved MIT License and is not an OSI-approved open source license.
+
+Copyright (c) 2026 ff66ccff
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software for non-commercial purposes only, including without limitation
+the rights to use, copy, modify, merge, publish, distribute, and/or sublicense
+copies of the Software, subject to the following conditions:
+
+1. Non-Commercial Restriction. Commercial use of the Software is prohibited
+   without the prior express written permission of the copyright holder.
+   Commercial purposes include, without limitation:
+   (a) selling, renting, charging a fee for, or commercially licensing copies
+       of the Software or derivative works;
+   (b) incorporating or using the Software in or for a commercial product,
+       service, or offering, including paid, subscription-based, hosted, or
+       advertising-supported services;
+   (c) internal business operations intended to generate commercial revenue,
+       reduce commercial operating costs, or provide a commercial advantage;
+   (d) commercial distribution, paid deployment, or paid support whose primary
+       value is the Software itself.
+
+2. Attribution and Notice. The above copyright notice, this permission notice,
+   and the Non-Commercial Restriction must be included in all copies or
+   substantial portions of the Software. Any permitted sublicense or
+   redistribution must be under these same terms.
+
+3. No trademark or branding rights are granted beyond what is strictly
+   necessary to reproduce the copyright notice as required by this license.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
