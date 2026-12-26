@@ -1,5 +1,7 @@
 # DeepSeek 会话导出 · Harness
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 一个自包含的 Tampermonkey 油猴脚本：从 [chat.deepseek.com](https://chat.deepseek.com/) 选择历史会话，直接生成 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 官方导入插件可读取的 ZIP v3。
 
 安装文件只有一个：[`deepseek-harness-exporter.user.js`](deepseek-harness-exporter.user.js)。
@@ -63,6 +65,8 @@ npm test
 
 ## 许可证
 
-本项目采用 [MIT-NC 非商业许可证](LICENSE)：在保留版权与许可声明的前提下，允许为非商业目的使用、复制、修改、合并、发布、分发及再许可；未经版权人书面许可，不得用于商业目的、商业产品或收费服务。
+本项目采用 [MIT + No Capture License（MITNC-1.1）](LICENSE)，许可证正文取自 [`the-shop/mitnc` v1.1](https://github.com/the-shop/mitnc/tree/v1.1)，仅将版权人替换为 `ff66ccff`。
 
-MIT-NC 是 MIT 的自定义非商业变体，不是 OSI 认可的 MIT License 或开源许可证，GitHub 可能将仓库许可证识别为 `Other`。如需商用授权，请联系仓库所有者。
+这里的 **NC 是 No Capture，不是 NonCommercial**。除许可证第 2 节定义的 Excluded Party 外，任何个人或实体均可免费使用、复制、修改、合并、发布、分发、再许可及销售本作品，商用不受“非商业”限制。许可证针对符合特定公共知识捕获行为的排除方保留权利；完整定义、安全港、终止与恢复条件以 [`LICENSE`](LICENSE) 正文为准。
+
+MITNC-1.1 是源码可用许可证（Source-Available），不是 OSI 认可的开源许可证，GitHub 会将仓库许可证识别为 `Other`。`package.json` 按上游建议使用 `SEE LICENSE IN LICENSE`。
